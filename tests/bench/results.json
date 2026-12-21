@@ -1,0 +1,2899 @@
+{
+ "date": "2026-12-21",
+ "machine": {
+  "cpu": "AMD Ryzen 9 7950X3D 16-Core Processor",
+  "logical_cpus": 32,
+  "ram_bytes": 130454470656,
+  "kernel": "7.3.6-3-cachyos",
+  "os": "CachyOS",
+  "podman": "podman version 6.2.1",
+  "python": "3.14.10",
+  "network": "rootless Podman, pasta; -p 127.0.0.1:PORT; the LLM reached through pasta -T 18900"
+ },
+ "versions": {
+  "chattower": {
+   "version": "0.1.0",
+   "image": "localhost/chattower-bench:latest",
+   "built_from": "this repository"
+  },
+  "openwebui": {
+   "version": "0.14.3",
+   "image": "ghcr.io/open-webui/open-webui:main",
+   "revision": "8f8ff29b4c6e869049ccc915b2d73ab5ff3f03d4",
+   "created": "2026-12-19T01:36:21.305Z",
+   "note": "package.json says 0.14.3; the image is main at this revision, one commit after the v0.14.3 tag (pyodide-lock.json only)"
+  },
+  "librechat": {
+   "version": "v0.8.9",
+   "release": "https://github.com/LibreChat-AI/LibreChat/releases/tag/v0.8.9",
+   "release_date": "2026-11-17",
+   "compose": "docker-compose.yml at v0.8.9",
+   "images": {
+    "api": {
+     "image": "registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+     "id": "074847b1c1f007bbf394eacbf9876fb0729bf7700ae1b6f0f1f3a99cbc995d58",
+     "repo_digests": [
+      "registry.librechat.ai/librechat-ai/librechat@sha256:4a3967a47031c1fdba8302a6a341be7671101e40b617f7934ba25aac69fcea2b",
+      "registry.librechat.ai/librechat-ai/librechat@sha256:51550d041e298f0740d98743a3ffdeac9be4cf6dcb1bcd938e6db8779c420fc4"
+     ],
+     "size_bytes": 2898977821,
+     "created": "2026-11-17 14:28:02.374363443 +0000 UTC"
+    },
+    "mongodb": {
+     "image": "docker.io/library/mongo:8.0.20",
+     "id": "73f09bc85313df6d3dac816349da171a858031322b81d1d2098409b8a62d786e",
+     "repo_digests": [
+      "docker.io/library/mongo@sha256:098862b1339f031900ca66cf8fef799e616d6324fa41b9a263f2ec899552c1ef",
+      "docker.io/library/mongo@sha256:972a9fa5d0f06418faa85d3f831ebba14e203a55dee5cd2dbcaf09490d2eff31"
+     ],
+     "size_bytes": 957049020,
+     "created": "2026-04-15 20:46:07.267679805 +0000 UTC"
+    },
+    "meilisearch": {
+     "image": "docker.io/getmeili/meilisearch:v1.35.1",
+     "id": "2df74ee0447228030608a1ceb4d77987f5f83d9e56a0714c92b7e5423993efc4",
+     "repo_digests": [
+      "docker.io/getmeili/meilisearch@sha256:8b57fc3c7f46535ddef3828df1538465ac19d892eb57c9a10da6df0880bd5856",
+      "docker.io/getmeili/meilisearch@sha256:f8d986130128f830e4439f31add56033d74a34bb8942b50b93ff9630289d761c"
+     ],
+     "size_bytes": 157739214,
+     "created": "2026-02-16 17:23:33.917394211 +0000 UTC"
+    },
+    "vectordb": {
+     "image": "docker.io/pgvector/pgvector:0.8.0-pg15-trixie",
+     "id": "1493afd6cc99c05d611913cd5731aa0a081aefd9ff0b805552e66dc150b17ccc",
+     "repo_digests": [
+      "docker.io/pgvector/pgvector@sha256:7ed468f55926b0284a51848dcb2d7a4cc645581a508f6293956f1fca51bdeceb",
+      "docker.io/pgvector/pgvector@sha256:8809cfffff0082cf260c9ac752f1dd1afc77f6f0a55c4e6411321e78efc3d9a5"
+     ],
+     "size_bytes": 455683021,
+     "created": "2025-08-24 02:41:24.425022507 +0000 UTC"
+    },
+    "rag_api": {
+     "image": "registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite:v0.9.2",
+     "id": "ab2384d8ff63d1628bab48c1fbb610e0935f94fde16993a2c600795cc830548d",
+     "repo_digests": [
+      "registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite@sha256:7d98fef291f94f4fe493afd55e8354571d413eb70adbd127f0fa37414d3ca001",
+      "registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite@sha256:d26428698ca3cf06e51b9d35fabe3742def3d01fb1a7b0f101589053cf31b141"
+     ],
+     "size_bytes": 1771924018,
+     "created": "2026-12-14 17:47:15.065775374 +0000 UTC"
+    },
+    "admin-panel": {
+     "image": "registry.librechat.ai/librechat-ai/librechat-admin-panel:1.1.0",
+     "id": "38eb8dd67e681c32eb13619b04cff5dcf63073cec3c63052c729918a5645ee32",
+     "repo_digests": [
+      "registry.librechat.ai/librechat-ai/librechat-admin-panel@sha256:766e518450da1adaea90fd17cbf7fb87e6d31cd8b23b38e9bfba0be2cf1c8d6a",
+      "registry.librechat.ai/librechat-ai/librechat-admin-panel@sha256:820a09974324dfbfbc4b35650f62ae4910c51d70ff99c0168578ecfc9904bd9d"
+     ],
+     "size_bytes": 1089995859,
+     "created": "2026-11-18 11:23:25.492045964 +0000 UTC"
+    }
+   }
+  }
+ },
+ "stand_in_llm": {
+  "reply_tokens": 300,
+  "tokens_per_second": 50,
+  "script": "llm.py"
+ },
+ "method": {
+  "seconds_per_level": 60,
+  "levels": [
+   1,
+   10
+  ],
+  "repeats": 2,
+  "levels_note": "chattower and openwebui were also run at 50 and 100 chats on 2026-12-21; those runs stay in their by_concurrency but are left out of the doc",
+  "idle": "60 s sampled at 1 Hz after a restart and 120 s of settling; median",
+  "peak": "memory.peak of the container cgroup, reset per run (per-fd write)",
+  "cpu": "cpu.stat usage_usec of the container cgroup over the run, including the drain of the last replies"
+ },
+ "apps": {
+  "chattower": {
+   "app": "chattower",
+   "container": "ct-bench",
+   "image": "localhost/chattower-bench:latest",
+   "args": [],
+   "env": {},
+   "image_id": "f4dd8352416927044dc6dc95545e423232900af3e4afed2619dbb1165437fe8f",
+   "image_digest": "sha256:0fc63bb07a0963441a7efee6543926420154dd72152178e9240d027318693c69",
+   "image_size_bytes": 10707238,
+   "seconds_per_level": 60.0,
+   "repeats": 2,
+   "started": "2026-12-21T02:19:20+0200",
+   "run_command": "podman run -d --name ct-bench --network pasta:-T,18900 -p 127.0.0.1:18181:8181 -v ct-bench:/data localhost/chattower-bench:latest",
+   "first_start_seconds": 0.307,
+   "first_start_peak_memory": 3371008,
+   "first_start_memory": {
+    "current": 1966080,
+    "anon": 1110016,
+    "file": 536576,
+    "kernel": 319488,
+    "swap": 0
+   },
+   "start_seconds": 0.146,
+   "settle_cpu_trace": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "idle": {
+    "seconds": 60,
+    "samples": 60,
+    "median": {
+     "current": 3166208.0,
+     "anon": 774144.0,
+     "file": 28672.0,
+     "kernel": 290816.0,
+     "swap": 0.0
+    },
+    "max_current": 3166208,
+    "min_current": 3166208,
+    "cpu_percent_of_one_core": 0.001
+   },
+   "load": [
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 60.04,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.022752584889531136,
+     "ttft_p95": 0.023682805011048913,
+     "ttft_max": 0.023682805011048913,
+     "reply_median": 6.004465130157769,
+     "reply_p95": 6.0062242350541055,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.136,
+     "measured_wall": 60.16,
+     "peak_memory": 7012352,
+     "max_sampled_memory": 6754304,
+     "cpu_seconds_per_reply": 0.0136,
+     "cpu_percent_of_one_core": 0.2,
+     "memory_after": {
+      "current": 5697536,
+      "anon": 991232,
+      "file": 1011712,
+      "kernel": 331776,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 60.55,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.029129551025107503,
+     "ttft_p95": 0.20059592300094664,
+     "ttft_max": 0.2927736649289727,
+     "reply_median": 6.014079216867685,
+     "reply_p95": 6.182683906052262,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.563,
+     "measured_wall": 60.67,
+     "peak_memory": 10838016,
+     "max_sampled_memory": 10838016,
+     "cpu_seconds_per_reply": 0.0056,
+     "cpu_percent_of_one_core": 0.9,
+     "memory_after": {
+      "current": 8531968,
+      "anon": 1253376,
+      "file": 4132864,
+      "kernel": 462848,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 50,
+     "seconds": 60.0,
+     "wall": 72.59,
+     "completed": 212,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 12.116836543893442,
+     "ttft_p95": 12.223268884932622,
+     "ttft_max": 12.224063263041899,
+     "reply_median": 18.120025733020157,
+     "reply_p95": 18.21218663500622,
+     "pieces_median": 300.0,
+     "cpu_seconds": 1.178,
+     "measured_wall": 72.71,
+     "peak_memory": 9854976,
+     "max_sampled_memory": 9826304,
+     "cpu_seconds_per_reply": 0.0056,
+     "cpu_percent_of_one_core": 1.6,
+     "memory_after": {
+      "current": 7901184,
+      "anon": 1589248,
+      "file": 4161536,
+      "kernel": 512000,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 100,
+     "seconds": 60.0,
+     "wall": 84.55,
+     "completed": 252,
+     "failed": 0,
+     "busy_429": 138,
+     "error_kinds": {},
+     "ttft_median": 24.18649089988321,
+     "ttft_p95": 24.20177747006528,
+     "ttft_max": 24.231314423959702,
+     "reply_median": 30.17189166182652,
+     "reply_p95": 30.214977694209665,
+     "pieces_median": 300.0,
+     "cpu_seconds": 1.235,
+     "measured_wall": 84.66,
+     "peak_memory": 10313728,
+     "max_sampled_memory": 10072064,
+     "cpu_seconds_per_reply": 0.0049,
+     "cpu_percent_of_one_core": 1.5,
+     "memory_after": {
+      "current": 8798208,
+      "anon": 1966080,
+      "file": 4173824,
+      "kernel": 532480,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 60.06,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.02216083905659616,
+     "ttft_p95": 0.05042414297349751,
+     "ttft_max": 0.05042414297349751,
+     "reply_median": 6.0033674370497465,
+     "reply_p95": 6.031329927034676,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.109,
+     "measured_wall": 60.17,
+     "peak_memory": 7868416,
+     "max_sampled_memory": 7868416,
+     "cpu_seconds_per_reply": 0.0109,
+     "cpu_percent_of_one_core": 0.2,
+     "memory_after": {
+      "current": 7057408,
+      "anon": 1429504,
+      "file": 4173824,
+      "kernel": 421888,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 60.18,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.02725871093571186,
+     "ttft_p95": 0.057215712033212185,
+     "ttft_max": 0.05785571993328631,
+     "reply_median": 6.0088268499821424,
+     "reply_p95": 6.038939700927585,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.549,
+     "measured_wall": 60.28,
+     "peak_memory": 8458240,
+     "max_sampled_memory": 8364032,
+     "cpu_seconds_per_reply": 0.0055,
+     "cpu_percent_of_one_core": 0.9,
+     "memory_after": {
+      "current": 6995968,
+      "anon": 1323008,
+      "file": 4173824,
+      "kernel": 471040,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 50,
+     "seconds": 60.0,
+     "wall": 72.5,
+     "completed": 212,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 12.105711897835135,
+     "ttft_p95": 12.173747986089438,
+     "ttft_max": 12.174198531080037,
+     "reply_median": 18.112822997150943,
+     "reply_p95": 18.157533838180825,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.993,
+     "measured_wall": 72.61,
+     "peak_memory": 9326592,
+     "max_sampled_memory": 9240576,
+     "cpu_seconds_per_reply": 0.0047,
+     "cpu_percent_of_one_core": 1.4,
+     "memory_after": {
+      "current": 7536640,
+      "anon": 1687552,
+      "file": 4173824,
+      "kernel": 507904,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 100,
+     "seconds": 60.0,
+     "wall": 84.59,
+     "completed": 252,
+     "failed": 0,
+     "busy_429": 138,
+     "error_kinds": {},
+     "ttft_median": 24.19619635795243,
+     "ttft_p95": 24.227676258888096,
+     "ttft_max": 24.229560669045895,
+     "reply_median": 30.182556214975193,
+     "reply_p95": 30.22391689592041,
+     "pieces_median": 300.0,
+     "cpu_seconds": 1.277,
+     "measured_wall": 84.7,
+     "peak_memory": 10645504,
+     "max_sampled_memory": 10625024,
+     "cpu_seconds_per_reply": 0.0051,
+     "cpu_percent_of_one_core": 1.5,
+     "memory_after": {
+      "current": 9166848,
+      "anon": 2011136,
+      "file": 4173824,
+      "kernel": 516096,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    }
+   ],
+   "after_settle_cpu_trace": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "after_load": {
+    "seconds": 30,
+    "samples": 30,
+    "median": {
+     "current": 6053888.0,
+     "anon": 1478656.0,
+     "file": 4173824.0,
+     "kernel": 401408.0,
+     "swap": 0.0
+    },
+    "max_current": 6053888,
+    "min_current": 6053888,
+    "cpu_percent_of_one_core": 0.001
+   },
+   "peak_memory_whole_run": 10838016,
+   "finished": "2026-12-21T02:35:38+0200",
+   "by_concurrency": {
+    "1": {
+     "runs": 2,
+     "completed": [
+      10,
+      10
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      7012352,
+      7868416
+     ],
+     "peak_memory_max": 7868416,
+     "cpu_seconds_per_reply": [
+      0.0136,
+      0.0109
+     ],
+     "cpu_seconds_per_reply_mean": 0.01225,
+     "cpu_percent_of_one_core": [
+      0.2,
+      0.2
+     ],
+     "ttft_median": [
+      0.022752584889531136,
+      0.02216083905659616
+     ],
+     "ttft_p95": [
+      0.023682805011048913,
+      0.05042414297349751
+     ],
+     "reply_median": [
+      6.004465130157769,
+      6.0033674370497465
+     ]
+    },
+    "10": {
+     "runs": 2,
+     "completed": [
+      100,
+      100
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      10838016,
+      8458240
+     ],
+     "peak_memory_max": 10838016,
+     "cpu_seconds_per_reply": [
+      0.0056,
+      0.0055
+     ],
+     "cpu_seconds_per_reply_mean": 0.005549999999999999,
+     "cpu_percent_of_one_core": [
+      0.9,
+      0.9
+     ],
+     "ttft_median": [
+      0.029129551025107503,
+      0.02725871093571186
+     ],
+     "ttft_p95": [
+      0.20059592300094664,
+      0.057215712033212185
+     ],
+     "reply_median": [
+      6.014079216867685,
+      6.0088268499821424
+     ]
+    },
+    "50": {
+     "runs": 2,
+     "completed": [
+      212,
+      212
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      9854976,
+      9326592
+     ],
+     "peak_memory_max": 9854976,
+     "cpu_seconds_per_reply": [
+      0.0056,
+      0.0047
+     ],
+     "cpu_seconds_per_reply_mean": 0.00515,
+     "cpu_percent_of_one_core": [
+      1.6,
+      1.4
+     ],
+     "ttft_median": [
+      12.116836543893442,
+      12.105711897835135
+     ],
+     "ttft_p95": [
+      12.223268884932622,
+      12.173747986089438
+     ],
+     "reply_median": [
+      18.120025733020157,
+      18.112822997150943
+     ]
+    },
+    "100": {
+     "runs": 2,
+     "completed": [
+      252,
+      252
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      138,
+      138
+     ],
+     "peak_memory": [
+      10313728,
+      10645504
+     ],
+     "peak_memory_max": 10645504,
+     "cpu_seconds_per_reply": [
+      0.0049,
+      0.0051
+     ],
+     "cpu_seconds_per_reply_mean": 0.005,
+     "cpu_percent_of_one_core": [
+      1.5,
+      1.5
+     ],
+     "ttft_median": [
+      24.18649089988321,
+      24.19619635795243
+     ],
+     "ttft_p95": [
+      24.20177747006528,
+      24.227676258888096
+     ],
+     "reply_median": [
+      30.17189166182652,
+      30.182556214975193
+     ]
+    }
+   }
+  },
+  "chattower-8m-container": {
+   "app": "chattower-8m-container",
+   "container": "ct8c-bench",
+   "pod": false,
+   "image": "localhost/chattower-bench:latest",
+   "args": [],
+   "podman_args": [
+    "--memory",
+    "8m"
+   ],
+   "env": {},
+   "seconds_per_level": 60.0,
+   "repeats": 1,
+   "started": "2026-12-21T03:24:00+0200",
+   "loadavg_start": [
+    2.57763671875,
+    2.39111328125,
+    2.5126953125
+   ],
+   "image_id": "f4dd8352416927044dc6dc95545e423232900af3e4afed2619dbb1165437fe8f",
+   "image_digest": "sha256:0fc63bb07a0963441a7efee6543926420154dd72152178e9240d027318693c69",
+   "image_size_bytes": 10707238,
+   "run_command": "podman run -d --name ct8c-bench --network pasta:-T,18900 --memory 8m -p 127.0.0.1:18130:8181 -v ct8c-bench:/data localhost/chattower-bench:latest",
+   "first_start_seconds": 0.456,
+   "first_start_peak_memory": 3641344,
+   "first_start_memory": {
+    "current": 1937408,
+    "anon": 1085440,
+    "file": 536576,
+    "kernel": 315392,
+    "sock": 0,
+    "slab": 139112,
+    "swap": 0
+   },
+   "start_seconds": 0.205,
+   "settle_cpu_trace": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "idle": {
+    "seconds": 60,
+    "samples": 60,
+    "median": {
+     "current": 3170304.0,
+     "anon": 765952.0,
+     "file": 28672.0,
+     "kernel": 290816.0,
+     "sock": 0.0,
+     "slab": 106904.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     0.87646484375,
+     1.947265625,
+     2.3359375
+    ],
+    "max_current": 3170304,
+    "min_current": 3170304,
+    "cpu_percent_of_one_core": 0.001,
+    "memory_events": {
+     "low": 0,
+     "high": 0,
+     "max": 0,
+     "oom": 0,
+     "oom_kill": 0,
+     "oom_group_kill": 0,
+     "sock_throttled": 0
+    }
+   },
+   "load": [
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 60.13,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.02350468118675053,
+     "ttft_p95": 0.030307220993563533,
+     "ttft_max": 0.030307220993563533,
+     "reply_median": 6.005093492101878,
+     "reply_p95": 6.069154751021415,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.142,
+     "measured_wall": 60.24,
+     "peak_memory": 7270400,
+     "max_sampled_memory": 7241728,
+     "max_sampled_breakdown": {
+      "current": 7241728,
+      "anon": 995328,
+      "file": 1077248,
+      "kernel": 339968,
+      "sock": 0,
+      "slab": 152072,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0142,
+     "cpu_percent_of_one_core": 0.2,
+     "memory_after": {
+      "current": 6627328,
+      "anon": 995328,
+      "file": 1355776,
+      "kernel": 348160,
+      "sock": 0,
+      "slab": 161928,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      0.87646484375,
+      1.947265625,
+      2.3359375
+     ],
+     "loadavg_after": [
+      0.52197265625,
+      1.64990234375,
+      2.2080078125
+     ],
+     "container_running": true,
+     "restarts": 0,
+     "repeat": 1
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 62.27,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.055682891979813576,
+     "ttft_p95": 1.2789413798600435,
+     "ttft_max": 1.2793297129683197,
+     "reply_median": 6.047264514956623,
+     "reply_p95": 7.272903257980943,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.642,
+     "measured_wall": 62.37,
+     "peak_memory": 8650752,
+     "max_sampled_memory": 8593408,
+     "max_sampled_breakdown": {
+      "current": 8593408,
+      "anon": 1241088,
+      "file": 3743744,
+      "kernel": 540672,
+      "sock": 0,
+      "slab": 351368,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0064,
+     "cpu_percent_of_one_core": 1.0,
+     "memory_after": {
+      "current": 8314880,
+      "anon": 1241088,
+      "file": 3743744,
+      "kernel": 536576,
+      "sock": 0,
+      "slab": 350280,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 327,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      0.40576171875,
+      1.56787109375,
+      2.17138671875
+     ],
+     "loadavg_after": [
+      1.64697265625,
+      1.68994140625,
+      2.169921875
+     ],
+     "container_running": true,
+     "restarts": 0,
+     "repeat": 1
+    }
+   ],
+   "after_settle_cpu_trace": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "after_load": {
+    "seconds": 30,
+    "samples": 30,
+    "median": {
+     "current": 7417856.0,
+     "anon": 1191936.0,
+     "file": 3743744.0,
+     "kernel": 397312.0,
+     "sock": 0.0,
+     "slab": 213880.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     1.35205078125,
+     1.59228515625,
+     2.0810546875
+    ],
+    "max_current": 7417856,
+    "min_current": 7417856,
+    "cpu_percent_of_one_core": 0.001
+   },
+   "peak_memory_whole_run": 8650752,
+   "memory_events_whole_run": {
+    "low": 0,
+    "high": 0,
+    "max": 327,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0,
+    "sock_throttled": 0
+   },
+   "finished": "2026-12-21T03:31:34+0200",
+   "by_concurrency": {
+    "1": {
+     "runs": 1,
+     "completed": [
+      10
+     ],
+     "failed": [
+      0
+     ],
+     "busy_429": [
+      0
+     ],
+     "peak_memory": [
+      7270400
+     ],
+     "peak_memory_max": 7270400,
+     "cpu_seconds_per_reply": [
+      0.0142
+     ],
+     "cpu_seconds_per_reply_mean": 0.0142,
+     "cpu_percent_of_one_core": [
+      0.2
+     ],
+     "ttft_median": [
+      0.02350468118675053
+     ],
+     "ttft_p95": [
+      0.030307220993563533
+     ],
+     "reply_median": [
+      6.005093492101878
+     ]
+    },
+    "10": {
+     "runs": 1,
+     "completed": [
+      100
+     ],
+     "failed": [
+      0
+     ],
+     "busy_429": [
+      0
+     ],
+     "peak_memory": [
+      8650752
+     ],
+     "peak_memory_max": 8650752,
+     "cpu_seconds_per_reply": [
+      0.0064
+     ],
+     "cpu_seconds_per_reply_mean": 0.0064,
+     "cpu_percent_of_one_core": [
+      1.0
+     ],
+     "ttft_median": [
+      0.055682891979813576
+     ],
+     "ttft_p95": [
+      1.2789413798600435
+     ],
+     "reply_median": [
+      6.047264514956623
+     ]
+    }
+   }
+  },
+  "openwebui": {
+   "app": "openwebui",
+   "container": "owui-bench",
+   "image": "ghcr.io/open-webui/open-webui:main",
+   "args": [],
+   "env": {
+    "OPENAI_API_BASE_URL": "http://127.0.0.1:18900/v1",
+    "OPENAI_API_KEY": "bench",
+    "ENABLE_OLLAMA_API": "false"
+   },
+   "image_id": "1ab7fa4fc10ec298e7a668cbda2b99991e3d1c75d9b0bc7a34fbffd0350c1eb0",
+   "image_digest": "sha256:5b3466d1311a7f456c480bdaaec03bdd3e9983280f93bf226c68104ea21d2c02",
+   "image_size_bytes": 4386236661,
+   "seconds_per_level": 60.0,
+   "repeats": 2,
+   "started": "2026-12-21T02:35:38+0200",
+   "run_command": "podman run -d --name owui-bench --network pasta:-T,18900 -p 127.0.0.1:18080:8080 -v owui-bench:/app/backend/data -e OPENAI_API_BASE_URL=http://127.0.0.1:18900/v1 -e OPENAI_API_KEY=bench -e ENABLE_OLLAMA_API=false ghcr.io/open-webui/open-webui:main",
+   "first_start_seconds": 26.574,
+   "first_start_peak_memory": 1875021824,
+   "first_start_memory": {
+    "current": 1082408960,
+    "anon": 619773952,
+    "file": 417906688,
+    "kernel": 40501248,
+    "sock": 0,
+    "slab": 34370968,
+    "swap": 0
+   },
+   "start_seconds": 11.871,
+   "settle_cpu_trace": [
+    0.2,
+    0.22,
+    0.23,
+    0.22,
+    0.23,
+    0.24,
+    0.23,
+    0.23,
+    0.23,
+    0.2,
+    0.23,
+    0.25
+   ],
+   "idle": {
+    "seconds": 60,
+    "samples": 60,
+    "median": {
+     "current": 698032128.0,
+     "anon": 596008960.0,
+     "file": 67289088.0,
+     "kernel": 32014336.0,
+     "sock": 0.0,
+     "slab": 27047016.0,
+     "swap": 0.0
+    },
+    "max_current": 698966016,
+    "min_current": 697573376,
+    "cpu_percent_of_one_core": 0.231
+   },
+   "load": [
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 60.12,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.02913209400139749,
+     "ttft_p95": 0.050699020037427545,
+     "ttft_max": 0.050699020037427545,
+     "reply_median": 6.00995202595368,
+     "reply_p95": 6.031620451016352,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.527,
+     "measured_wall": 60.23,
+     "peak_memory": 701882368,
+     "max_sampled_memory": 701865984,
+     "max_sampled_breakdown": {
+      "current": 701865984,
+      "anon": 597348352,
+      "file": 67465216,
+      "kernel": 32075776,
+      "sock": 0,
+      "slab": 27084896,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0527,
+     "cpu_percent_of_one_core": 0.9,
+     "memory_after": {
+      "current": 700035072,
+      "anon": 597356544,
+      "file": 67465216,
+      "kernel": 32067584,
+      "sock": 0,
+      "slab": 27082160,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 60.52,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.06304419715888798,
+     "ttft_p95": 0.09215974202379584,
+     "ttft_max": 0.09846128686331213,
+     "reply_median": 6.045660536969081,
+     "reply_p95": 6.072694848990068,
+     "pieces_median": 300.0,
+     "cpu_seconds": 2.744,
+     "measured_wall": 60.63,
+     "peak_memory": 709361664,
+     "max_sampled_memory": 709320704,
+     "max_sampled_breakdown": {
+      "current": 709320704,
+      "anon": 601882624,
+      "file": 67469312,
+      "kernel": 32817152,
+      "sock": 4096,
+      "slab": 27326648,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0274,
+     "cpu_percent_of_one_core": 4.5,
+     "memory_after": {
+      "current": 705847296,
+      "anon": 602079232,
+      "file": 67469312,
+      "kernel": 32862208,
+      "sock": 4096,
+      "slab": 27344144,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 50,
+     "seconds": 60.0,
+     "wall": 62.89,
+     "completed": 500,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.2397668268531561,
+     "ttft_p95": 0.8542254690546542,
+     "ttft_max": 0.8779029061552137,
+     "reply_median": 6.220976244891062,
+     "reply_p95": 6.825912486994639,
+     "pieces_median": 300.0,
+     "cpu_seconds": 11.624,
+     "measured_wall": 63.0,
+     "peak_memory": 734273536,
+     "max_sampled_memory": 734040064,
+     "max_sampled_breakdown": {
+      "current": 734040064,
+      "anon": 622686208,
+      "file": 67473408,
+      "kernel": 35844096,
+      "sock": 4096,
+      "slab": 28452208,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0232,
+     "cpu_percent_of_one_core": 18.4,
+     "memory_after": {
+      "current": 694251520,
+      "anon": 624050176,
+      "file": 30842880,
+      "kernel": 35332096,
+      "sock": 0,
+      "slab": 28102840,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 100,
+     "seconds": 60.0,
+     "wall": 64.51,
+     "completed": 1000,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.28469599899835885,
+     "ttft_p95": 0.9029843211174011,
+     "ttft_max": 0.9594332589767873,
+     "reply_median": 6.265144587028772,
+     "reply_p95": 6.885915921069682,
+     "pieces_median": 300.0,
+     "cpu_seconds": 17.356,
+     "measured_wall": 64.62,
+     "peak_memory": 726216704,
+     "max_sampled_memory": 725667840,
+     "max_sampled_breakdown": {
+      "current": 725667840,
+      "anon": 648744960,
+      "file": 30846976,
+      "kernel": 37785600,
+      "sock": 212992,
+      "slab": 29133104,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0174,
+     "cpu_percent_of_one_core": 26.9,
+     "memory_after": {
+      "current": 720535552,
+      "anon": 648658944,
+      "file": 30846976,
+      "kernel": 37376000,
+      "sock": 4096,
+      "slab": 28788936,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 1
+    },
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 60.11,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.03033153503201902,
+     "ttft_p95": 0.3420326120685786,
+     "ttft_max": 0.3420326120685786,
+     "reply_median": 6.010998926125467,
+     "reply_p95": 6.012302458053455,
+     "pieces_median": 300.0,
+     "cpu_seconds": 0.882,
+     "measured_wall": 60.22,
+     "peak_memory": 723087360,
+     "max_sampled_memory": 723087360,
+     "max_sampled_breakdown": {
+      "current": 723087360,
+      "anon": 648126464,
+      "file": 30851072,
+      "kernel": 36982784,
+      "sock": 4096,
+      "slab": 28469168,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0882,
+     "cpu_percent_of_one_core": 1.5,
+     "memory_after": {
+      "current": 719314944,
+      "anon": 647884800,
+      "file": 30851072,
+      "kernel": 36978688,
+      "sock": 4096,
+      "slab": 28469352,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 60.57,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.07387871597893536,
+     "ttft_p95": 0.08732390683144331,
+     "ttft_max": 0.09159491118043661,
+     "reply_median": 6.054884573211893,
+     "reply_p95": 6.0701133261900395,
+     "pieces_median": 300.0,
+     "cpu_seconds": 2.235,
+     "measured_wall": 60.67,
+     "peak_memory": 724824064,
+     "max_sampled_memory": 724787200,
+     "max_sampled_breakdown": {
+      "current": 724787200,
+      "anon": 648417280,
+      "file": 30855168,
+      "kernel": 37101568,
+      "sock": 4096,
+      "slab": 28537096,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.0223,
+     "cpu_percent_of_one_core": 3.7,
+     "memory_after": {
+      "current": 719839232,
+      "anon": 648572928,
+      "file": 30855168,
+      "kernel": 37076992,
+      "sock": 4096,
+      "slab": 28552808,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 50,
+     "seconds": 60.0,
+     "wall": 62.66,
+     "completed": 500,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.25633109803311527,
+     "ttft_p95": 0.3758726289961487,
+     "ttft_max": 0.5266100009903312,
+     "reply_median": 6.228922869777307,
+     "reply_p95": 6.361944747855887,
+     "pieces_median": 300.0,
+     "cpu_seconds": 8.014,
+     "measured_wall": 62.77,
+     "peak_memory": 727556096,
+     "max_sampled_memory": 727547904,
+     "max_sampled_breakdown": {
+      "current": 727547904,
+      "anon": 649302016,
+      "file": 30859264,
+      "kernel": 38121472,
+      "sock": 4096,
+      "slab": 29085040,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.016,
+     "cpu_percent_of_one_core": 12.8,
+     "memory_after": {
+      "current": 721117184,
+      "anon": 649228288,
+      "file": 30859264,
+      "kernel": 37306368,
+      "sock": 4096,
+      "slab": 28689368,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    },
+    {
+     "concurrency": 100,
+     "seconds": 60.0,
+     "wall": 64.84,
+     "completed": 1000,
+     "failed": 0,
+     "busy_429": 0,
+     "error_kinds": {},
+     "ttft_median": 0.2914244099520147,
+     "ttft_p95": 0.974973337026313,
+     "ttft_max": 1.0100221410393715,
+     "reply_median": 6.27672407310456,
+     "reply_p95": 6.951428472995758,
+     "pieces_median": 300.0,
+     "cpu_seconds": 15.999,
+     "measured_wall": 64.94,
+     "peak_memory": 732491776,
+     "max_sampled_memory": 732135424,
+     "max_sampled_breakdown": {
+      "current": 732135424,
+      "anon": 653037568,
+      "file": 30863360,
+      "kernel": 38998016,
+      "sock": 12288,
+      "slab": 29489440,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.016,
+     "cpu_percent_of_one_core": 24.6,
+     "memory_after": {
+      "current": 723996672,
+      "anon": 651980800,
+      "file": 30863360,
+      "kernel": 37343232,
+      "sock": 4096,
+      "slab": 28568944,
+      "swap": 0
+     },
+     "container_running": true,
+     "repeat": 2
+    }
+   ],
+   "after_settle_cpu_trace": [
+    0.26,
+    0.24,
+    0.27,
+    0.26,
+    0.23,
+    0.22
+   ],
+   "after_load": {
+    "seconds": 30,
+    "samples": 30,
+    "median": {
+     "current": 722733056.0,
+     "anon": 651554816.0,
+     "file": 30863360.0,
+     "kernel": 37302272.0,
+     "sock": 4096.0,
+     "slab": 28538872.0,
+     "swap": 0.0
+    },
+    "max_current": 723259392,
+    "min_current": 722235392,
+    "cpu_percent_of_one_core": 0.253
+   },
+   "peak_memory_whole_run": 734273536,
+   "finished": "2026-12-21T02:52:02+0200",
+   "by_concurrency": {
+    "1": {
+     "runs": 2,
+     "completed": [
+      10,
+      10
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      701882368,
+      723087360
+     ],
+     "peak_memory_max": 723087360,
+     "cpu_seconds_per_reply": [
+      0.0527,
+      0.0882
+     ],
+     "cpu_seconds_per_reply_mean": 0.07045,
+     "cpu_percent_of_one_core": [
+      0.9,
+      1.5
+     ],
+     "ttft_median": [
+      0.02913209400139749,
+      0.03033153503201902
+     ],
+     "ttft_p95": [
+      0.050699020037427545,
+      0.3420326120685786
+     ],
+     "reply_median": [
+      6.00995202595368,
+      6.010998926125467
+     ]
+    },
+    "10": {
+     "runs": 2,
+     "completed": [
+      100,
+      100
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      709361664,
+      724824064
+     ],
+     "peak_memory_max": 724824064,
+     "cpu_seconds_per_reply": [
+      0.0274,
+      0.0223
+     ],
+     "cpu_seconds_per_reply_mean": 0.02485,
+     "cpu_percent_of_one_core": [
+      4.5,
+      3.7
+     ],
+     "ttft_median": [
+      0.06304419715888798,
+      0.07387871597893536
+     ],
+     "ttft_p95": [
+      0.09215974202379584,
+      0.08732390683144331
+     ],
+     "reply_median": [
+      6.045660536969081,
+      6.054884573211893
+     ]
+    },
+    "50": {
+     "runs": 2,
+     "completed": [
+      500,
+      500
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      734273536,
+      727556096
+     ],
+     "peak_memory_max": 734273536,
+     "cpu_seconds_per_reply": [
+      0.0232,
+      0.016
+     ],
+     "cpu_seconds_per_reply_mean": 0.0196,
+     "cpu_percent_of_one_core": [
+      18.4,
+      12.8
+     ],
+     "ttft_median": [
+      0.2397668268531561,
+      0.25633109803311527
+     ],
+     "ttft_p95": [
+      0.8542254690546542,
+      0.3758726289961487
+     ],
+     "reply_median": [
+      6.220976244891062,
+      6.228922869777307
+     ]
+    },
+    "100": {
+     "runs": 2,
+     "completed": [
+      1000,
+      1000
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      726216704,
+      732491776
+     ],
+     "peak_memory_max": 732491776,
+     "cpu_seconds_per_reply": [
+      0.0174,
+      0.016
+     ],
+     "cpu_seconds_per_reply_mean": 0.0167,
+     "cpu_percent_of_one_core": [
+      26.9,
+      24.6
+     ],
+     "ttft_median": [
+      0.28469599899835885,
+      0.2914244099520147
+     ],
+     "ttft_p95": [
+      0.9029843211174011,
+      0.974973337026313
+     ],
+     "reply_median": [
+      6.265144587028772,
+      6.27672407310456
+     ]
+    }
+   }
+  },
+  "librechat-minimal": {
+   "app": "librechat-minimal",
+   "container": "lcmin-bench",
+   "pod": true,
+   "image": "registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+   "args": [],
+   "podman_args": [],
+   "env": {},
+   "seconds_per_level": 60.0,
+   "repeats": 2,
+   "started": "2026-12-21T03:41:55+0200",
+   "loadavg_start": [
+    1.435546875,
+    1.841796875,
+    2.1337890625
+   ],
+   "env_changes": {
+    "BAN_VIOLATIONS": "false",
+    "LOGIN_MAX": "1000",
+    "REGISTER_MAX": "100",
+    "MESSAGE_IP_MAX": "100000",
+    "CONCURRENT_MESSAGE_MAX": "100"
+   },
+   "images": {
+    "api": {
+     "image": "registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+     "id": "074847b1c1f007bbf394eacbf9876fb0729bf7700ae1b6f0f1f3a99cbc995d58",
+     "digest": "sha256:51550d041e298f0740d98743a3ffdeac9be4cf6dcb1bcd938e6db8779c420fc4",
+     "size_bytes": 2898977821
+    },
+    "mongodb": {
+     "image": "docker.io/library/mongo:8.0.20",
+     "id": "73f09bc85313df6d3dac816349da171a858031322b81d1d2098409b8a62d786e",
+     "digest": "sha256:972a9fa5d0f06418faa85d3f831ebba14e203a55dee5cd2dbcaf09490d2eff31",
+     "size_bytes": 957049020
+    }
+   },
+   "image_size_bytes": 3856026841,
+   "run_command": [
+    "podman pod create --name lcmin-bench --network pasta:-T,18900 -p 127.0.0.1:18120:3080 --add-host mongodb:127.0.0.1 --add-host api:127.0.0.1",
+    "podman create --pod lcmin-bench --name lcmin-bench-mongodb --restart always -v lcmin-bench-data-node:/data/db docker.io/library/mongo:8.0.20 mongod --noauth",
+    "podman create --pod lcmin-bench --name lcmin-bench-api --restart always -v /home/eli/Projects/chat-platform/tests/bench/raw/lcmin-bench-work/.env:/app/.env -v /home/eli/Projects/chat-platform/tests/bench/librechat/librechat.yaml:/app/librechat.yaml:ro -v lcmin-bench-images:/app/client/public/images -v lcmin-bench-uploads:/app/uploads -v lcmin-bench-logs:/app/logs -v lcmin-bench-skill:/app/skill -v lcmin-bench-librechat-data:/app/data -e HOST=0.0.0.0 -e MONGO_URI=mongodb://mongodb:27017/LibreChat -e LIBRECHAT_TEMP_CREDENTIALS_PATH=/app/data/.env.temp registry.librechat.ai/librechat-ai/librechat:v0.8.9"
+   ],
+   "first_start_seconds": 6.794,
+   "first_start_peak_memory": 916951040,
+   "first_start_memory": {
+    "current": 911077376,
+    "anon": 854114304,
+    "file": 4726784,
+    "kernel": 35168256,
+    "sock": 0,
+    "slab": 15930216,
+    "swap": 0
+   },
+   "start_seconds": 2.435,
+   "settle_cpu_trace": [
+    0.71,
+    0.53,
+    0.48,
+    0.43,
+    0.53,
+    0.92,
+    0.52,
+    0.55,
+    0.61,
+    0.52,
+    2.95,
+    0.82
+   ],
+   "idle": {
+    "seconds": 60,
+    "samples": 60,
+    "median": {
+     "current": 703000576.0,
+     "anon": 551104512.0,
+     "file": 104644608.0,
+     "kernel": 25731072.0,
+     "sock": 0.0,
+     "slab": 12899624.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     8.6328125,
+     4.60791015625,
+     3.1064453125
+    ],
+    "max_current": 703909888,
+    "min_current": 702099456,
+    "cpu_percent_of_one_core": 0.592,
+    "memory_events": {
+     "low": 0,
+     "high": 0,
+     "max": 0,
+     "oom": 0,
+     "oom_kill": 0,
+     "oom_group_kill": 0,
+     "sock_throttled": 0
+    },
+    "per_container": {
+     "ddcf1af6290b-infra": {
+      "current": 270336,
+      "anon": 57344,
+      "file": 0,
+      "cpu_usec": 4833
+     },
+     "lcmin-bench-mongodb": {
+      "current": 242532352,
+      "anon": 133427200,
+      "file": 104648704,
+      "cpu_usec": 1166338
+     },
+     "lcmin-bench-api": {
+      "current": 460853248,
+      "anon": 417939456,
+      "file": 0,
+      "cpu_usec": 3105864
+     }
+    }
+   },
+   "load": [
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 62.89,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.04413406690582633,
+     "ttft_p95": 0.43278198898769915,
+     "ttft_max": 0.43278198898769915,
+     "reply_median": 6.250140936113894,
+     "reply_p95": 6.671455706004053,
+     "pieces_median": 300.0,
+     "cpu_seconds": 4.782,
+     "measured_wall": 62.92,
+     "peak_memory": 898985984,
+     "max_sampled_memory": 896729088,
+     "max_sampled_breakdown": {
+      "current": 896729088,
+      "anon": 719847424,
+      "file": 116539392,
+      "kernel": 27136000,
+      "sock": 0,
+      "slab": 13153752,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.4782,
+     "cpu_percent_of_one_core": 7.6,
+     "memory_after": {
+      "current": 856293376,
+      "anon": 666722304,
+      "file": 118226944,
+      "kernel": 26906624,
+      "sock": 0,
+      "slab": 13201280,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      8.6328125,
+      4.60791015625,
+      3.1064453125
+     ],
+     "loadavg_after": [
+      9.90625,
+      5.68896484375,
+      3.57275390625
+     ],
+     "per_container_after": {
+      "ddcf1af6290b-infra": {
+       "current": 270336,
+       "anon": 57344,
+       "file": 0,
+       "cpu_usec": 4833
+      },
+      "lcmin-bench-mongodb": {
+       "current": 252813312,
+       "anon": 142065664,
+       "file": 106192896,
+       "cpu_usec": 1577237
+      },
+      "lcmin-bench-api": {
+       "current": 602468352,
+       "anon": 524599296,
+       "file": 12034048,
+       "cpu_usec": 7603363
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "ddcf1af6290b-infra": 0,
+      "lcmin-bench-mongodb": 0,
+      "lcmin-bench-api": 0
+     },
+     "repeat": 1
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 62.98,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.0501220989972353,
+     "ttft_p95": 0.18543730000965297,
+     "ttft_max": 0.19594996981322765,
+     "reply_median": 6.2536295359022915,
+     "reply_p95": 6.405554044991732,
+     "pieces_median": 300.0,
+     "cpu_seconds": 12.138,
+     "measured_wall": 63.01,
+     "peak_memory": 1108160512,
+     "max_sampled_memory": 1107771392,
+     "max_sampled_breakdown": {
+      "current": 1107771392,
+      "anon": 904425472,
+      "file": 120307712,
+      "kernel": 33525760,
+      "sock": 4096,
+      "slab": 13603768,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1214,
+     "cpu_percent_of_one_core": 19.3,
+     "memory_after": {
+      "current": 1107410944,
+      "anon": 904425472,
+      "file": 120307712,
+      "kernel": 33525760,
+      "sock": 4096,
+      "slab": 13603768,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      10.91845703125,
+      6.11474609375,
+      3.74609375
+     ],
+     "loadavg_after": [
+      13.74755859375,
+      7.8251953125,
+      4.49658203125
+     ],
+     "per_container_after": {
+      "ddcf1af6290b-infra": {
+       "current": 270336,
+       "anon": 57344,
+       "file": 0,
+       "cpu_usec": 4833
+      },
+      "lcmin-bench-mongodb": {
+       "current": 274173952,
+       "anon": 161263616,
+       "file": 107388928,
+       "cpu_usec": 2690907
+      },
+      "lcmin-bench-api": {
+       "current": 832487424,
+       "anon": 743104512,
+       "file": 12918784,
+       "cpu_usec": 19381021
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "ddcf1af6290b-infra": 0,
+      "lcmin-bench-mongodb": 0,
+      "lcmin-bench-api": 0
+     },
+     "repeat": 1
+    },
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 62.32,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.03346464294008911,
+     "ttft_p95": 0.035855417139828205,
+     "ttft_max": 0.035855417139828205,
+     "reply_median": 6.230924271978438,
+     "reply_p95": 6.241770196007565,
+     "pieces_median": 300.0,
+     "cpu_seconds": 1.867,
+     "measured_wall": 62.34,
+     "peak_memory": 1116962816,
+     "max_sampled_memory": 1116962816,
+     "max_sampled_breakdown": {
+      "current": 1116962816,
+      "anon": 912261120,
+      "file": 120561664,
+      "kernel": 33595392,
+      "sock": 0,
+      "slab": 13604720,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1867,
+     "cpu_percent_of_one_core": 3.0,
+     "memory_after": {
+      "current": 1116487680,
+      "anon": 912261120,
+      "file": 120561664,
+      "kernel": 33595392,
+      "sock": 0,
+      "slab": 13604720,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      14.00048828125,
+      8.17578125,
+      4.66552734375
+     ],
+     "loadavg_after": [
+      11.5673828125,
+      8.6484375,
+      5.0556640625
+     ],
+     "per_container_after": {
+      "ddcf1af6290b-infra": {
+       "current": 270336,
+       "anon": 57344,
+       "file": 0,
+       "cpu_usec": 4833
+      },
+      "lcmin-bench-mongodb": {
+       "current": 281849856,
+       "anon": 169656320,
+       "file": 107548672,
+       "cpu_usec": 3100534
+      },
+      "lcmin-bench-api": {
+       "current": 833720320,
+       "anon": 742547456,
+       "file": 13012992,
+       "cpu_usec": 20989346
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "ddcf1af6290b-infra": 0,
+      "lcmin-bench-mongodb": 0,
+      "lcmin-bench-api": 0
+     },
+     "repeat": 2
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 62.9,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.045773131074383855,
+     "ttft_p95": 0.20660518296062946,
+     "ttft_max": 0.22436156892217696,
+     "reply_median": 6.248533291975036,
+     "reply_p95": 6.4036198949906975,
+     "pieces_median": 300.0,
+     "cpu_seconds": 10.061,
+     "measured_wall": 62.92,
+     "peak_memory": 1196204032,
+     "max_sampled_memory": 1195675648,
+     "max_sampled_breakdown": {
+      "current": 1195675648,
+      "anon": 989175808,
+      "file": 121544704,
+      "kernel": 35172352,
+      "sock": 4096,
+      "slab": 13731544,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1006,
+     "cpu_percent_of_one_core": 16.0,
+     "memory_after": {
+      "current": 1196204032,
+      "anon": 989175808,
+      "file": 121544704,
+      "kernel": 35172352,
+      "sock": 4096,
+      "slab": 13731544,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      9.36572265625,
+      8.34326171875,
+      5.03271484375
+     ],
+     "loadavg_after": [
+      4.97900390625,
+      7.2626953125,
+      4.86669921875
+     ],
+     "per_container_after": {
+      "ddcf1af6290b-infra": {
+       "current": 270336,
+       "anon": 57344,
+       "file": 0,
+       "cpu_usec": 4833
+      },
+      "lcmin-bench-mongodb": {
+       "current": 283869184,
+       "anon": 171773952,
+       "file": 107655168,
+       "cpu_usec": 4149998
+      },
+      "lcmin-bench-api": {
+       "current": 911470592,
+       "anon": 817344512,
+       "file": 13889536,
+       "cpu_usec": 30602880
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "ddcf1af6290b-infra": 0,
+      "lcmin-bench-mongodb": 0,
+      "lcmin-bench-api": 0
+     },
+     "repeat": 2
+    }
+   ],
+   "after_settle_cpu_trace": [
+    0.5,
+    0.56,
+    2.92,
+    0.39,
+    0.81,
+    0.55
+   ],
+   "after_load": {
+    "seconds": 30,
+    "samples": 30,
+    "median": {
+     "current": 956555264.0,
+     "anon": 756228096.0,
+     "file": 121786368.0,
+     "kernel": 30277632.0,
+     "sock": 0.0,
+     "slab": 13493656.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     7.85888671875,
+     7.41015625,
+     5.16357421875
+    ],
+    "max_current": 957542400,
+    "min_current": 956272640,
+    "cpu_percent_of_one_core": 0.574,
+    "per_container": {
+     "ddcf1af6290b-infra": {
+      "current": 270336,
+      "anon": 57344,
+      "file": 0,
+      "cpu_usec": 4833
+     },
+     "lcmin-bench-mongodb": {
+      "current": 287952896,
+      "anon": 175968256,
+      "file": 107884544,
+      "cpu_usec": 4615650
+     },
+     "lcmin-bench-api": {
+      "current": 668028928,
+      "anon": 580202496,
+      "file": 13901824,
+      "cpu_usec": 30998690
+     }
+    }
+   },
+   "peak_memory_whole_run": 1198460928,
+   "memory_events_whole_run": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0,
+    "sock_throttled": 0
+   },
+   "finished": "2026-12-21T03:52:26+0200",
+   "by_concurrency": {
+    "1": {
+     "runs": 2,
+     "completed": [
+      10,
+      10
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      898985984,
+      1116962816
+     ],
+     "peak_memory_max": 1116962816,
+     "cpu_seconds_per_reply": [
+      0.4782,
+      0.1867
+     ],
+     "cpu_seconds_per_reply_mean": 0.33245,
+     "cpu_percent_of_one_core": [
+      7.6,
+      3.0
+     ],
+     "ttft_median": [
+      0.04413406690582633,
+      0.03346464294008911
+     ],
+     "ttft_p95": [
+      0.43278198898769915,
+      0.035855417139828205
+     ],
+     "reply_median": [
+      6.250140936113894,
+      6.230924271978438
+     ]
+    },
+    "10": {
+     "runs": 2,
+     "completed": [
+      100,
+      100
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      1108160512,
+      1196204032
+     ],
+     "peak_memory_max": 1196204032,
+     "cpu_seconds_per_reply": [
+      0.1214,
+      0.1006
+     ],
+     "cpu_seconds_per_reply_mean": 0.11099999999999999,
+     "cpu_percent_of_one_core": [
+      19.3,
+      16.0
+     ],
+     "ttft_median": [
+      0.0501220989972353,
+      0.045773131074383855
+     ],
+     "ttft_p95": [
+      0.18543730000965297,
+      0.20660518296062946
+     ],
+     "reply_median": [
+      6.2536295359022915,
+      6.248533291975036
+     ]
+    }
+   }
+  },
+  "librechat": {
+   "app": "librechat",
+   "container": "lc-bench",
+   "pod": true,
+   "image": "registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+   "args": [],
+   "podman_args": [],
+   "env": {},
+   "seconds_per_level": 60.0,
+   "repeats": 2,
+   "started": "2026-12-21T03:52:26+0200",
+   "loadavg_start": [
+    7.85888671875,
+    7.41015625,
+    5.16357421875
+   ],
+   "env_changes": {
+    "BAN_VIOLATIONS": "false",
+    "LOGIN_MAX": "1000",
+    "REGISTER_MAX": "100",
+    "MESSAGE_IP_MAX": "100000",
+    "CONCURRENT_MESSAGE_MAX": "100",
+    "ADMIN_PANEL_SESSION_SECRET": "(random)"
+   },
+   "images": {
+    "api": {
+     "image": "registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+     "id": "074847b1c1f007bbf394eacbf9876fb0729bf7700ae1b6f0f1f3a99cbc995d58",
+     "digest": "sha256:51550d041e298f0740d98743a3ffdeac9be4cf6dcb1bcd938e6db8779c420fc4",
+     "size_bytes": 2898977821
+    },
+    "mongodb": {
+     "image": "docker.io/library/mongo:8.0.20",
+     "id": "73f09bc85313df6d3dac816349da171a858031322b81d1d2098409b8a62d786e",
+     "digest": "sha256:972a9fa5d0f06418faa85d3f831ebba14e203a55dee5cd2dbcaf09490d2eff31",
+     "size_bytes": 957049020
+    },
+    "meilisearch": {
+     "image": "docker.io/getmeili/meilisearch:v1.35.1",
+     "id": "2df74ee0447228030608a1ceb4d77987f5f83d9e56a0714c92b7e5423993efc4",
+     "digest": "sha256:f8d986130128f830e4439f31add56033d74a34bb8942b50b93ff9630289d761c",
+     "size_bytes": 157739214
+    },
+    "vectordb": {
+     "image": "docker.io/pgvector/pgvector:0.8.0-pg15-trixie",
+     "id": "1493afd6cc99c05d611913cd5731aa0a081aefd9ff0b805552e66dc150b17ccc",
+     "digest": "sha256:7ed468f55926b0284a51848dcb2d7a4cc645581a508f6293956f1fca51bdeceb",
+     "size_bytes": 455683021
+    },
+    "rag_api": {
+     "image": "registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite:v0.9.2",
+     "id": "ab2384d8ff63d1628bab48c1fbb610e0935f94fde16993a2c600795cc830548d",
+     "digest": "sha256:7d98fef291f94f4fe493afd55e8354571d413eb70adbd127f0fa37414d3ca001",
+     "size_bytes": 1771924018
+    },
+    "admin-panel": {
+     "image": "registry.librechat.ai/librechat-ai/librechat-admin-panel:1.1.0",
+     "id": "38eb8dd67e681c32eb13619b04cff5dcf63073cec3c63052c729918a5645ee32",
+     "digest": "sha256:820a09974324dfbfbc4b35650f62ae4910c51d70ff99c0168578ecfc9904bd9d",
+     "size_bytes": 1089995859
+    }
+   },
+   "image_size_bytes": 7331368953,
+   "run_command": [
+    "podman pod create --name lc-bench --network pasta:-T,18900 -p 127.0.0.1:18110:3080 -p 127.0.0.1:18111:3000 --add-host mongodb:127.0.0.1 --add-host api:127.0.0.1 --add-host meilisearch:127.0.0.1 --add-host vectordb:127.0.0.1 --add-host rag_api:127.0.0.1",
+    "podman create --pod lc-bench --name lc-bench-mongodb --restart always -v lc-bench-data-node:/data/db docker.io/library/mongo:8.0.20 mongod --noauth",
+    "podman create --pod lc-bench --name lc-bench-meilisearch --restart always -e MEILI_HOST=http://meilisearch:7700 -e MEILI_NO_ANALYTICS=true -e MEILI_MASTER_KEY= -v lc-bench-meili:/meili_data docker.io/getmeili/meilisearch:v1.35.1",
+    "podman create --pod lc-bench --name lc-bench-vectordb --restart always -e POSTGRES_DB=mydatabase -e POSTGRES_USER=myuser -e POSTGRES_PASSWORD=mypassword -v lc-bench-pgdata2:/var/lib/postgresql/data docker.io/pgvector/pgvector:0.8.0-pg15-trixie",
+    "podman create --pod lc-bench --name lc-bench-rag_api --restart always -e DB_HOST=vectordb -e RAG_PORT=8000 --env-file /home/eli/Projects/chat-platform/tests/bench/raw/lc-bench-work/.env registry.librechat.ai/librechat-ai/librechat-rag-api-dev-lite:v0.9.2",
+    "podman create --pod lc-bench --name lc-bench-api --restart always -v /home/eli/Projects/chat-platform/tests/bench/raw/lc-bench-work/.env:/app/.env -v /home/eli/Projects/chat-platform/tests/bench/librechat/librechat.yaml:/app/librechat.yaml:ro -v lc-bench-images:/app/client/public/images -v lc-bench-uploads:/app/uploads -v lc-bench-logs:/app/logs -v lc-bench-skill:/app/skill -v lc-bench-librechat-data:/app/data -e HOST=0.0.0.0 -e MONGO_URI=mongodb://mongodb:27017/LibreChat -e LIBRECHAT_TEMP_CREDENTIALS_PATH=/app/data/.env.temp -e MEILI_HOST=http://meilisearch:7700 -e RAG_PORT=8000 -e RAG_API_URL=http://rag_api:8000 registry.librechat.ai/librechat-ai/librechat:v0.8.9",
+    "podman create --pod lc-bench --name lc-bench-admin-panel --restart always -e PORT=3000 -e SESSION_SECRET=55aed4e1d18623ba28c7e07b0dc2f464fdcaa888c9e47875f691a7cd312fae71 -e API_SERVER_URL=http://api:3080 -e VITE_API_BASE_URL=http://localhost:3080 -e SESSION_COOKIE_SECURE=false registry.librechat.ai/librechat-ai/librechat-admin-panel:1.1.0"
+   ],
+   "first_start_seconds": 7.883,
+   "first_start_peak_memory": 1597820928,
+   "first_start_memory": {
+    "current": 1590644736,
+    "anon": 1244336128,
+    "file": 265633792,
+    "kernel": 57286656,
+    "sock": 0,
+    "slab": 30129768,
+    "swap": 0
+   },
+   "start_seconds": 2.506,
+   "settle_cpu_trace": [
+    1.94,
+    1.2,
+    0.95,
+    0.78,
+    0.75,
+    1.06,
+    0.62,
+    0.78,
+    0.72,
+    0.63,
+    2.42,
+    1.11
+   ],
+   "idle": {
+    "seconds": 60,
+    "samples": 60,
+    "median": {
+     "current": 1113241600.0,
+     "anon": 931401728.0,
+     "file": 122101760.0,
+     "kernel": 43147264.0,
+     "sock": 0.0,
+     "slab": 22856496.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     5.83642578125,
+     6.81689453125,
+     5.48388671875
+    ],
+    "max_current": 1118347264,
+    "min_current": 1111916544,
+    "cpu_percent_of_one_core": 0.765,
+    "memory_events": {
+     "low": 0,
+     "high": 0,
+     "max": 0,
+     "oom": 0,
+     "oom_kill": 0,
+     "oom_group_kill": 0,
+     "sock_throttled": 0
+    },
+    "per_container": {
+     "dc0c271331a6-infra": {
+      "current": 270336,
+      "anon": 53248,
+      "file": 0,
+      "cpu_usec": 4690
+     },
+     "lc-bench-mongodb": {
+      "current": 241635328,
+      "anon": 132485120,
+      "file": 105275392,
+      "cpu_usec": 1099356
+     },
+     "lc-bench-meilisearch": {
+      "current": 188112896,
+      "anon": 184881152,
+      "file": 36864,
+      "cpu_usec": 307124
+     },
+     "lc-bench-vectordb": {
+      "current": 37974016,
+      "anon": 16515072,
+      "file": 16793600,
+      "cpu_usec": 117347
+     },
+     "lc-bench-rag_api": {
+      "current": 165376000,
+      "anon": 156958720,
+      "file": 0,
+      "cpu_usec": 2179978
+     },
+     "lc-bench-api": {
+      "current": 457236480,
+      "anon": 420552704,
+      "file": 12288,
+      "cpu_usec": 3198413
+     },
+     "lc-bench-admin-panel": {
+      "current": 22106112,
+      "anon": 19808256,
+      "file": 0,
+      "cpu_usec": 201919
+     }
+    }
+   },
+   "load": [
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 62.8,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.0426630349829793,
+     "ttft_p95": 0.3490788440685719,
+     "ttft_max": 0.3490788440685719,
+     "reply_median": 6.248840712942183,
+     "reply_p95": 6.559967726003379,
+     "pieces_median": 300.0,
+     "cpu_seconds": 4.26,
+     "measured_wall": 62.82,
+     "peak_memory": 1301536768,
+     "max_sampled_memory": 1294831616,
+     "max_sampled_breakdown": {
+      "current": 1294831616,
+      "anon": 1098407936,
+      "file": 122126336,
+      "kernel": 44740608,
+      "sock": 0,
+      "slab": 23177392,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.426,
+     "cpu_percent_of_one_core": 6.8,
+     "memory_after": {
+      "current": 1250529280,
+      "anon": 1044930560,
+      "file": 122724352,
+      "kernel": 44490752,
+      "sock": 4096,
+      "slab": 23212696,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      5.83642578125,
+      6.81689453125,
+      5.48388671875
+     ],
+     "loadavg_after": [
+      5.17919921875,
+      6.56298828125,
+      5.4873046875
+     ],
+     "per_container_after": {
+      "dc0c271331a6-infra": {
+       "current": 270336,
+       "anon": 53248,
+       "file": 0,
+       "cpu_usec": 4690
+      },
+      "lc-bench-mongodb": {
+       "current": 252248064,
+       "anon": 141131776,
+       "file": 106082304,
+       "cpu_usec": 1479105
+      },
+      "lc-bench-meilisearch": {
+       "current": 188076032,
+       "anon": 184881152,
+       "file": 28672,
+       "cpu_usec": 402200
+      },
+      "lc-bench-vectordb": {
+       "current": 37658624,
+       "anon": 16515072,
+       "file": 16547840,
+       "cpu_usec": 126889
+      },
+      "lc-bench-rag_api": {
+       "current": 165371904,
+       "anon": 156954624,
+       "file": 0,
+       "cpu_usec": 2239529
+      },
+      "lc-bench-api": {
+       "current": 584736768,
+       "anon": 525586432,
+       "file": 65536,
+       "cpu_usec": 7019713
+      },
+      "lc-bench-admin-panel": {
+       "current": 21639168,
+       "anon": 19808256,
+       "file": 0,
+       "cpu_usec": 213159
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "dc0c271331a6-infra": 0,
+      "lc-bench-mongodb": 0,
+      "lc-bench-meilisearch": 0,
+      "lc-bench-vectordb": 0,
+      "lc-bench-rag_api": 0,
+      "lc-bench-api": 0,
+      "lc-bench-admin-panel": 0
+     },
+     "repeat": 1
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 62.87,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.04821001295931637,
+     "ttft_p95": 0.1304039191454649,
+     "ttft_max": 0.1347909460309893,
+     "reply_median": 6.258442937163636,
+     "reply_p95": 6.373951342888176,
+     "pieces_median": 300.0,
+     "cpu_seconds": 10.733,
+     "measured_wall": 62.89,
+     "peak_memory": 1488162816,
+     "max_sampled_memory": 1485975552,
+     "max_sampled_breakdown": {
+      "current": 1485975552,
+      "anon": 1268744192,
+      "file": 125030400,
+      "kernel": 47898624,
+      "sock": 4096,
+      "slab": 22689256,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1073,
+     "cpu_percent_of_one_core": 17.1,
+     "memory_after": {
+      "current": 1488125952,
+      "anon": 1271599104,
+      "file": 125054976,
+      "kernel": 47865856,
+      "sock": 0,
+      "slab": 22649640,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      4.1669921875,
+      6.27294921875,
+      5.4091796875
+     ],
+     "loadavg_after": [
+      4.75439453125,
+      5.80419921875,
+      5.29150390625
+     ],
+     "per_container_after": {
+      "dc0c271331a6-infra": {
+       "current": 270336,
+       "anon": 53248,
+       "file": 0,
+       "cpu_usec": 4690
+      },
+      "lc-bench-mongodb": {
+       "current": 274378752,
+       "anon": 162660352,
+       "file": 107282432,
+       "cpu_usec": 2423151
+      },
+      "lc-bench-meilisearch": {
+       "current": 188076032,
+       "anon": 184881152,
+       "file": 28672,
+       "cpu_usec": 515750
+      },
+      "lc-bench-vectordb": {
+       "current": 24657920,
+       "anon": 5840896,
+       "file": 16789504,
+       "cpu_usec": 153045
+      },
+      "lc-bench-rag_api": {
+       "current": 165330944,
+       "anon": 156954624,
+       "file": 0,
+       "cpu_usec": 2299127
+      },
+      "lc-bench-api": {
+       "current": 813195264,
+       "anon": 741601280,
+       "file": 954368,
+       "cpu_usec": 17345933
+      },
+      "lc-bench-admin-panel": {
+       "current": 21233664,
+       "anon": 19607552,
+       "file": 0,
+       "cpu_usec": 226355
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "dc0c271331a6-infra": 0,
+      "lc-bench-mongodb": 0,
+      "lc-bench-meilisearch": 0,
+      "lc-bench-vectordb": 0,
+      "lc-bench-rag_api": 0,
+      "lc-bench-api": 0,
+      "lc-bench-admin-panel": 0
+     },
+     "repeat": 1
+    },
+    {
+     "concurrency": 1,
+     "seconds": 60.0,
+     "wall": 62.31,
+     "completed": 10,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.032158095156773925,
+     "ttft_p95": 0.03330546710640192,
+     "ttft_max": 0.03330546710640192,
+     "reply_median": 6.233450617874041,
+     "reply_p95": 6.241852538892999,
+     "pieces_median": 300.0,
+     "cpu_seconds": 1.667,
+     "measured_wall": 62.33,
+     "peak_memory": 1493413888,
+     "max_sampled_memory": 1492721664,
+     "max_sampled_breakdown": {
+      "current": 1492721664,
+      "anon": 1273384960,
+      "file": 125304832,
+      "kernel": 48058368,
+      "sock": 0,
+      "slab": 22726336,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1667,
+     "cpu_percent_of_one_core": 2.7,
+     "memory_after": {
+      "current": 1492119552,
+      "anon": 1273266176,
+      "file": 125304832,
+      "kernel": 47882240,
+      "sock": 0,
+      "slab": 22659648,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      4.193359375,
+      5.63232421875,
+      5.2431640625
+     ],
+     "loadavg_after": [
+      2.71484375,
+      4.951171875,
+      5.0322265625
+     ],
+     "per_container_after": {
+      "dc0c271331a6-infra": {
+       "current": 270336,
+       "anon": 53248,
+       "file": 0,
+       "cpu_usec": 4690
+      },
+      "lc-bench-mongodb": {
+       "current": 281559040,
+       "anon": 168955904,
+       "file": 107446272,
+       "cpu_usec": 2802220
+      },
+      "lc-bench-meilisearch": {
+       "current": 188076032,
+       "anon": 184881152,
+       "file": 28672,
+       "cpu_usec": 630433
+      },
+      "lc-bench-vectordb": {
+       "current": 25157632,
+       "anon": 5840896,
+       "file": 16789504,
+       "cpu_usec": 165532
+      },
+      "lc-bench-rag_api": {
+       "current": 165326848,
+       "anon": 156954624,
+       "file": 0,
+       "cpu_usec": 2351422
+      },
+      "lc-bench-api": {
+       "current": 809619456,
+       "anon": 736935936,
+       "file": 1040384,
+       "cpu_usec": 18612804
+      },
+      "lc-bench-admin-panel": {
+       "current": 21352448,
+       "anon": 19644416,
+       "file": 0,
+       "cpu_usec": 243150
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "dc0c271331a6-infra": 0,
+      "lc-bench-mongodb": 0,
+      "lc-bench-meilisearch": 0,
+      "lc-bench-vectordb": 0,
+      "lc-bench-rag_api": 0,
+      "lc-bench-api": 0,
+      "lc-bench-admin-panel": 0
+     },
+     "repeat": 2
+    },
+    {
+     "concurrency": 10,
+     "seconds": 60.0,
+     "wall": 62.88,
+     "completed": 100,
+     "failed": 0,
+     "busy_429": 0,
+     "busy_kinds": {},
+     "error_kinds": {},
+     "ttft_median": 0.0476360060274601,
+     "ttft_p95": 0.11372435395605862,
+     "ttft_max": 0.12833038601092994,
+     "reply_median": 6.25436922791414,
+     "reply_p95": 6.36330886092037,
+     "pieces_median": 300.0,
+     "cpu_seconds": 10.277,
+     "measured_wall": 62.9,
+     "peak_memory": 1528958976,
+     "max_sampled_memory": 1528455168,
+     "max_sampled_breakdown": {
+      "current": 1528455168,
+      "anon": 1303805952,
+      "file": 126332928,
+      "kernel": 48517120,
+      "sock": 4096,
+      "slab": 22736432,
+      "swap": 0
+     },
+     "cpu_seconds_per_reply": 0.1028,
+     "cpu_percent_of_one_core": 16.3,
+     "memory_after": {
+      "current": 1528958976,
+      "anon": 1303805952,
+      "file": 126332928,
+      "kernel": 48517120,
+      "sock": 4096,
+      "slab": 22736432,
+      "swap": 0
+     },
+     "memory_events": {
+      "low": 0,
+      "high": 0,
+      "max": 0,
+      "oom": 0,
+      "oom_kill": 0,
+      "oom_group_kill": 0,
+      "sock_throttled": 0
+     },
+     "loadavg_before": [
+      2.30126953125,
+      4.71044921875,
+      4.95068359375
+     ],
+     "loadavg_after": [
+      4.8203125,
+      5.04443359375,
+      5.05126953125
+     ],
+     "per_container_after": {
+      "dc0c271331a6-infra": {
+       "current": 266240,
+       "anon": 53248,
+       "file": 0,
+       "cpu_usec": 4690
+      },
+      "lc-bench-mongodb": {
+       "current": 284364800,
+       "anon": 171548672,
+       "file": 107601920,
+       "cpu_usec": 3845589
+      },
+      "lc-bench-meilisearch": {
+       "current": 188071936,
+       "anon": 184881152,
+       "file": 28672,
+       "cpu_usec": 741525
+      },
+      "lc-bench-vectordb": {
+       "current": 24657920,
+       "anon": 5840896,
+       "file": 16789504,
+       "cpu_usec": 175480
+      },
+      "lc-bench-rag_api": {
+       "current": 165326848,
+       "anon": 156954624,
+       "file": 0,
+       "cpu_usec": 2425903
+      },
+      "lc-bench-api": {
+       "current": 841867264,
+       "anon": 764882944,
+       "file": 1912832,
+       "cpu_usec": 28293329
+      },
+      "lc-bench-admin-panel": {
+       "current": 23592960,
+       "anon": 19644416,
+       "file": 0,
+       "cpu_usec": 257559
+      }
+     },
+     "container_running": true,
+     "restarts": {
+      "dc0c271331a6-infra": 0,
+      "lc-bench-mongodb": 0,
+      "lc-bench-meilisearch": 0,
+      "lc-bench-vectordb": 0,
+      "lc-bench-rag_api": 0,
+      "lc-bench-api": 0,
+      "lc-bench-admin-panel": 0
+     },
+     "repeat": 2
+    }
+   ],
+   "after_settle_cpu_trace": [
+    0.72,
+    0.72,
+    0.67,
+    2.91,
+    0.95,
+    0.84
+   ],
+   "after_load": {
+    "seconds": 30,
+    "samples": 30,
+    "median": {
+     "current": 1339506688.0,
+     "anon": 1123274752.0,
+     "file": 126578688.0,
+     "kernel": 43704320.0,
+     "sock": 0.0,
+     "slab": 22507144.0,
+     "swap": 0.0
+    },
+    "loadavg": [
+     3.06201171875,
+     4.41455078125,
+     4.82568359375
+    ],
+    "max_current": 1342435328,
+    "min_current": 1338015744,
+    "cpu_percent_of_one_core": 0.806,
+    "per_container": {
+     "dc0c271331a6-infra": {
+      "current": 266240,
+      "anon": 53248,
+      "file": 0,
+      "cpu_usec": 4690
+     },
+     "lc-bench-mongodb": {
+      "current": 288993280,
+      "anon": 175980544,
+      "file": 107831296,
+      "cpu_usec": 4279553
+     },
+     "lc-bench-meilisearch": {
+      "current": 188071936,
+      "anon": 184881152,
+      "file": 28672,
+      "cpu_usec": 887089
+     },
+     "lc-bench-vectordb": {
+      "current": 24719360,
+      "anon": 5840896,
+      "file": 16789504,
+      "cpu_usec": 196723
+     },
+     "lc-bench-rag_api": {
+      "current": 165326848,
+      "anon": 156954624,
+      "file": 0,
+      "cpu_usec": 2518524
+     },
+     "lc-bench-api": {
+      "current": 650719232,
+      "anon": 579919872,
+      "file": 1929216,
+      "cpu_usec": 28668676
+     },
+     "lc-bench-admin-panel": {
+      "current": 21278720,
+      "anon": 19644416,
+      "file": 0,
+      "cpu_usec": 275577
+     }
+    }
+   },
+   "peak_memory_whole_run": 1531359232,
+   "memory_events_whole_run": {
+    "low": 0,
+    "high": 0,
+    "max": 0,
+    "oom": 0,
+    "oom_kill": 0,
+    "oom_group_kill": 0,
+    "sock_throttled": 0
+   },
+   "finished": "2026-12-21T04:03:01+0200",
+   "by_concurrency": {
+    "1": {
+     "runs": 2,
+     "completed": [
+      10,
+      10
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      1301536768,
+      1493413888
+     ],
+     "peak_memory_max": 1493413888,
+     "cpu_seconds_per_reply": [
+      0.426,
+      0.1667
+     ],
+     "cpu_seconds_per_reply_mean": 0.29635,
+     "cpu_percent_of_one_core": [
+      6.8,
+      2.7
+     ],
+     "ttft_median": [
+      0.0426630349829793,
+      0.032158095156773925
+     ],
+     "ttft_p95": [
+      0.3490788440685719,
+      0.03330546710640192
+     ],
+     "reply_median": [
+      6.248840712942183,
+      6.233450617874041
+     ]
+    },
+    "10": {
+     "runs": 2,
+     "completed": [
+      100,
+      100
+     ],
+     "failed": [
+      0,
+      0
+     ],
+     "busy_429": [
+      0,
+      0
+     ],
+     "peak_memory": [
+      1488162816,
+      1528958976
+     ],
+     "peak_memory_max": 1528958976,
+     "cpu_seconds_per_reply": [
+      0.1073,
+      0.1028
+     ],
+     "cpu_seconds_per_reply_mean": 0.10505,
+     "cpu_percent_of_one_core": [
+      17.1,
+      16.3
+     ],
+     "ttft_median": [
+      0.04821001295931637,
+      0.0476360060274601
+     ],
+     "ttft_p95": [
+      0.1304039191454649,
+      0.11372435395605862
+     ],
+     "reply_median": [
+      6.258442937163636,
+      6.25436922791414
+     ]
+    }
+   }
+  }
+ }
+}

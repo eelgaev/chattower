@@ -1,0 +1,13 @@
+# LibreChat's config for the benchmark: one custom endpoint, the stand-in LLM on the host.
+version: 1.3.19
+cache: true
+endpoints:
+  custom:
+    - name: 'bench'
+      apiKey: 'bench'
+      baseURL: 'http://127.0.0.1:18900/v1'
+      models:
+        default: ['bench']
+        fetch: false
+      # Titles off, so each reply is one request to the LLM, as for the other apps.
+      titleConvo: false

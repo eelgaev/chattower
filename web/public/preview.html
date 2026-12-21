@@ -1,0 +1,26 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <!-- Pages written by a model are put into this one. Nothing here may be loaded from anywhere. Sending out by WebRTC
+         is blocked only where browsers know `webrtc`, so the app asks people not to type secrets into a preview. -->
+    <meta http-equiv="content-security-policy" content="default-src 'none'; script-src 'unsafe-inline' 'unsafe-eval'; style-src 'unsafe-inline'; img-src data: blob:; font-src data:; media-src data: blob:; webrtc 'block'" />
+    <script>
+      // Only inside of a sandbox, where the page can't act as the user.
+      if (self.origin === 'null' && parent !== self) {
+        // For browsers that don't know `webrtc` in the policy. A page that makes frames can get them back there.
+        delete self.RTCPeerConnection
+        delete self.webkitRTCPeerConnection
+        addEventListener('message', function on(e) {
+          if (e.source !== parent || typeof e.data.html !== 'string') return
+          removeEventListener('message', on)
+          document.open()
+          document.write(e.data.html)
+          document.close()
+        })
+        parent.postMessage('ready', '*')
+      }
+    </script>
+  </head>
+  <body></body>
+</html>

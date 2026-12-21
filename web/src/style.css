@@ -1,0 +1,184 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+/* Geist has no Hebrew letters, so those come from Heebo. */
+@font-face { font-family: "Geist"; font-weight: 100 900; font-display: swap; src: url("@fontsource-variable/geist/files/geist-latin-wght-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Geist"; font-weight: 100 900; font-display: swap; src: url("@fontsource-variable/geist/files/geist-latin-ext-wght-normal.woff2") format("woff2"); unicode-range: U+0100-02BA, U+02BD-02C5, U+02C7-02CC, U+02CE-02D7, U+02DD-02FF, U+1D00-1DBF, U+1E00-1E9F, U+1EF2-1EFF, U+2020, U+20A0-20AB, U+20AD-20C0, U+2113, U+2C60-2C7F, U+A720-A7FF; }
+@font-face { font-family: "Heebo"; font-weight: 100 900; font-display: swap; src: url("@fontsource-variable/heebo/files/heebo-hebrew-wght-normal.woff2") format("woff2"); unicode-range: U+0307-0308, U+0590-05FF, U+200C-2010, U+20AA, U+25CC, U+FB1D-FB4F; }
+
+/* public/theme.js sets this class for every theme that is dark right now. */
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * A theme is eight colors. Everything below them is mixed from those, on every element with a theme,
+ * so that the samples in the settings show their own theme.
+ */
+:root, [data-theme] {
+  --page: light-dark(#fff, #131716);
+  --side: light-dark(#f4f7f6, #191e1c);
+  --line: light-dark(#dde4e1, #2c3431);
+  --text: light-dark(#17201d, #e5ebe8);
+  --dim: light-dark(#55625c, #9aa6a1);
+  --brand: light-dark(#0b6b57, #4fc3a5);
+  --on-brand: light-dark(#fff, #06211a);
+  --bad: light-dark(#b3261e, #ff9a91);
+
+  --code-keyword: light-dark(#8e3b9e, #d4a0e8);
+  --code-string: light-dark(#2b6e2f, #a3d08a);
+  --code-number: light-dark(#9a4a00, #f0b27a);
+  --code-comment: light-dark(#5f6b66, #939f9a);
+  --code-function: light-dark(#1f5fae, #82b8f5);
+  --code-type: light-dark(#8a5a00, #e6cd7e);
+  --code-tag: var(--code-keyword);
+  --code-operator: var(--text);
+  --code-builtin: var(--code-type);
+  --code-variable: var(--code-type);
+  --code-property: var(--code-function);
+  --code-attr: var(--code-type);
+}
+:root, [data-theme=system] { color-scheme: light dark; }
+[data-theme=light] { color-scheme: light; }
+[data-theme=dark] { color-scheme: dark; }
+[data-theme=paper] { color-scheme: light; --page: #fbf6ea; --side: #f3ebd9; --line: #dfd3b9; --text: #3a3122; --dim: #69593f; --brand: #8a4b16; --on-brand: #fff; --code-comment: #6b6250; }
+[data-theme=sky] { color-scheme: light; --page: #f7fbff; --side: #e9f3fc; --line: #c9deef; --text: #12283b; --dim: #49637a; --brand: #0b62b0; --on-brand: #fff; --code-comment: #56697b; }
+[data-theme=rose] { color-scheme: light; --page: #fff8f9; --side: #fceef1; --line: #f0d2d9; --text: #35191f; --dim: #78535c; --brand: #b3244f; --on-brand: #fff; --bad: #a31212; --code-comment: #775a62; }
+[data-theme=ocean] { color-scheme: dark; --page: #0f1b2d; --side: #142337; --line: #2a3d57; --text: #dfe8f5; --dim: #95a8c2; --brand: #6cb6ff; --on-brand: #08182b; --code-comment: #8ea0ba; }
+[data-theme=forest] { color-scheme: dark; --page: #141c16; --side: #1a251d; --line: #31412f; --text: #e2eadf; --dim: #9db09a; --brand: #a5cf6f; --on-brand: #15200c; --code-comment: #93a590; }
+[data-theme=plum] { color-scheme: dark; --page: #1c1426; --side: #241a31; --line: #3f3052; --text: #ece4f5; --dim: #b0a0c4; --brand: #cda2ff; --on-brand: #25103d; --code-comment: #a596b8; }
+[data-theme=coffee] { color-scheme: dark; --page: #1e1712; --side: #271e18; --line: #453529; --text: #f0e6da; --dim: #b8a591; --brand: #f0ae62; --on-brand: #2b1803; --code-comment: #ad9b88; }
+[data-theme=onedark] { color-scheme: dark; --page: #282c34; --side: #21252b; --line: #3e4451; --text: #d7dae0; --dim: #a2a9b6; --brand: #61afef; --on-brand: #12202e; --code-comment: #9da5b4; }
+[data-theme=tokyo] { color-scheme: dark; --page: #1a1b26; --side: #16161e; --line: #2f334d; --text: #d5dbf5; --dim: #9aa3cb; --brand: #7aa2f7; --on-brand: #0f1730; --code-comment: #949dc6; }
+[data-theme=dracula] { color-scheme: dark; --page: #282a36; --side: #21222c; --line: #44475a; --text: #f8f8f2; --dim: #b3b9d4; --brand: #bd93f9; --on-brand: #21153a; --code-comment: #a3abc9; }
+[data-theme=nord] { color-scheme: dark; --page: #2e3440; --side: #292e39; --line: #434c5e; --text: #eceff4; --dim: #b4bccb; --brand: #88c0d0; --on-brand: #1a2a31; --code-comment: #a9b3c5; }
+[data-theme=gruvbox] { color-scheme: dark; --page: #282828; --side: #1f2021; --line: #4a4440; --text: #ebdbb2; --dim: #b8a994; --brand: #fabd2f; --on-brand: #2b2000; --code-comment: #b1a28d; }
+[data-theme=solar] { color-scheme: light; --page: #fdf6e3; --side: #f5edd6; --line: #ded5b8; --text: #2f4a52; --dim: #55676c; --brand: #1b659b; --on-brand: #fff; --code-comment: #5c6d70; }
+[data-theme=mint] { color-scheme: light; --page: #f6fcf9; --side: #e6f5ee; --line: #c6e2d5; --text: #12302a; --dim: #466860; --brand: #0a6f55; --on-brand: #fff; --code-comment: #52706a; }
+[data-theme=lavender] { color-scheme: light; --page: #faf8ff; --side: #f0ecfb; --line: #d9d1ef; --text: #261d3d; --dim: #62567f; --brand: #6a3fc0; --on-brand: #fff; --code-comment: #6a6084; }
+/* Code has its own colors, which codeThemes.ts puts next to this attribute. */
+[data-theme=code] {
+  color-scheme: var(--c-scheme); --page: var(--c-page); --side: var(--c-side); --line: var(--c-line); --text: var(--c-text); --dim: var(--c-dim); --brand: var(--c-function); --on-brand: var(--c-page); --bad: var(--c-tag);
+  --code-keyword: var(--c-keyword); --code-string: var(--c-string); --code-number: var(--c-number); --code-comment: var(--c-comment); --code-function: var(--c-function); --code-type: var(--c-type); --code-tag: var(--c-tag);
+  --code-operator: var(--c-operator); --code-builtin: var(--c-builtin); --code-variable: var(--c-variable); --code-property: var(--c-variable); --code-attr: var(--c-attr);
+}
+[data-theme=black] { color-scheme: dark; --page: #000; --side: #0a0a0b; --line: #2c2c31; --text: #e6e6e9; --dim: #9b9ba3; --code-comment: #9b9ba3; }
+[data-theme=contrast] { color-scheme: light dark; --page: light-dark(#fff, #000); --side: light-dark(#fff, #000); --line: light-dark(#000, #fff); --text: light-dark(#000, #fff); --dim: light-dark(#222, #e0e0e0); --brand: light-dark(#0000c8, #ffe600); --on-brand: light-dark(#fff, #000); --bad: light-dark(#9b0000, #ffa8a0); --code-keyword: light-dark(#6a0080, #f0b8ff); --code-string: light-dark(#004d00, #a8ff9e); --code-number: light-dark(#7a2e00, #ffc68a); --code-comment: light-dark(#333, #ccc); --code-function: light-dark(#003a8c, #a8d4ff); --code-type: light-dark(#5c3b00, #ffe994); }
+
+:root, [data-theme] {
+  --background: var(--page);
+  --foreground: var(--text);
+  --card: var(--page);
+  --card-foreground: var(--text);
+  --popover: light-dark(var(--page), color-mix(in oklab, var(--page), var(--text) 5%));
+  --popover-foreground: var(--text);
+  --primary: var(--brand);
+  --primary-foreground: var(--on-brand);
+  --secondary: color-mix(in oklab, var(--page), var(--text) 7%);
+  --secondary-foreground: var(--text);
+  --muted: color-mix(in oklab, var(--page), var(--text) 5%);
+  --muted-foreground: var(--dim);
+  --accent: color-mix(in oklab, var(--page), var(--brand) 12%);
+  --accent-foreground: var(--text);
+  --destructive: var(--bad);
+  --border: var(--line);
+  --input: color-mix(in oklab, var(--line), var(--text) 14%);
+  --ring: var(--brand);
+  --sidebar: var(--side);
+  --sidebar-foreground: var(--text);
+  --sidebar-primary: var(--brand);
+  --sidebar-primary-foreground: var(--on-brand);
+  --sidebar-accent: color-mix(in oklab, var(--side), var(--brand) 12%);
+  --sidebar-accent-foreground: var(--text);
+  --sidebar-border: var(--line);
+  --sidebar-ring: var(--brand);
+  --radius: 0.7rem;
+}
+
+@theme inline {
+  --font-sans: "Geist", "Heebo", system-ui, sans-serif;
+  --font-heading: var(--font-sans);
+  --font-mono: ui-monospace, "Cascadia Code", Menlo, Consolas, monospace;
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --radius-4xl: calc(var(--radius) * 2.6);
+}
+
+@layer base {
+  * { @apply border-border outline-ring/50; }
+  html { @apply font-sans; scrollbar-color: var(--input) transparent; }
+  [type=search]::-webkit-search-cancel-button { display: none; }
+  body { @apply bg-background text-foreground antialiased; }
+  button:not(:disabled), summary { cursor: pointer; }
+}
+
+@layer components {
+  /* What people and models wrote: larger than the interface around it, with room between the lines. */
+  .prose { @apply text-[0.9375rem] leading-7 wrap-break-word; }
+  .markdown { @apply flex min-w-0 flex-col gap-4; }
+  .markdown :is(h2, h3, h4, h5, h6) { @apply mt-2 text-base leading-snug font-semibold; }
+  .markdown h2 { @apply text-xl; }
+  .markdown h3 { @apply text-lg; }
+  .markdown > :first-child { @apply mt-0; }
+  .markdown :is(ul, ol) { @apply flex flex-col gap-1.5 ps-6; }
+  .markdown ul { @apply list-disc; }
+  .markdown ol { @apply list-decimal; }
+  .markdown li::marker { @apply text-muted-foreground; }
+  .markdown li > :is(ul, ol) { @apply mt-1.5; }
+  .markdown li.task { @apply -ms-6 flex list-none items-baseline gap-2; }
+  .markdown blockquote { @apply flex flex-col gap-3 border-s-2 border-primary/40 ps-4 text-muted-foreground; }
+  .markdown a:not([data-slot]) { @apply text-primary underline decoration-primary/40 underline-offset-4 hover:decoration-primary; }
+  .markdown :not(pre) > code { @apply rounded-sm bg-muted px-1.5 py-0.5 font-mono text-[0.86em]; }
+  .markdown :is(th, td) { @apply whitespace-normal; }
+
+  .hljs-comment, .hljs-quote, .hljs-meta { color: var(--code-comment); }
+  .hljs-keyword, .hljs-doctag, .hljs-template-tag, .hljs-selector-pseudo { color: var(--code-keyword); }
+  .hljs-name, .hljs-section, .hljs-selector-tag { color: var(--code-tag); }
+  .hljs-string, .hljs-regexp, .hljs-addition, .hljs-attribute, .hljs-char { color: var(--code-string); }
+  .hljs-number, .hljs-literal, .hljs-symbol, .hljs-selector-class { color: var(--code-number); }
+  .hljs-title, .hljs-bullet, .hljs-link, .hljs-selector-id { color: var(--code-function); }
+  .hljs-type, .hljs-title.class_ { color: var(--code-type); }
+  .hljs-built_in { color: var(--code-builtin); }
+  .hljs-variable, .hljs-template-variable { color: var(--code-variable); }
+  .hljs-property { color: var(--code-property); }
+  .hljs-attr, .hljs-selector-attr { color: var(--code-attr); }
+  .hljs-operator { color: var(--code-operator); }
+  .hljs-subst { color: var(--text); }
+  .hljs-deletion { color: var(--bad); }
+  .hljs-comment, .hljs-emphasis { font-style: italic; }
+  .hljs-strong, .hljs-section { font-weight: 600; }
+}
+
+/* The button next to selected lines in the editor. The editor decides where it is, so it can't be a component. */
+.ask-ai {
+  @apply rounded-md border bg-popover px-2 py-1 text-xs font-medium text-popover-foreground shadow-md hover:bg-muted;
+}

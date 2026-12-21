@@ -1,0 +1,6 @@
+# LibreChat's generated .env (with a random admin-panel secret) and the stand-in LLM's log.
+raw/*-work/
+llm.log
+__pycache__/
+raw/
+raw-*.log

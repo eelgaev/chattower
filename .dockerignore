@@ -1,0 +1,11 @@
+# Podman reads this file too.
+/target
+/web/node_modules
+/web/dist
+/data
+/chattower
+/chattower-*
+/.git
+/.claude
+/.cargo
+/features.md
